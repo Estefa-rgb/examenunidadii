@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotización Simple</title>
+    <link rel="stylesheet" href="/css/estilosCot.css">
+</head>
+<body>
+    <div class="cont">
+        <h1>Cotización</h1>
+        
+        <div class="fila">
+            <label for="valAuto">Valor del Automóvil:</label>
+            <input type="number" id="valAuto" min="0" placeholder="0">
+        </div>
+
+        <div class="fila">
+            <label for="plazoSel">Planes de Crédito</label>
+            <select id="plazoSel">
+                <option value="12">12 Meses</option>
+                <option value="18">18 Meses</option>
+                <option value="24">24 Meses</option>
+            </select>
+        </div>
+
+        <div class="fila">
+            <label for="engSel">Enganche:</label>
+            <select id="engSel">
+                <option value="0.10">10%</option>
+                <option value="0.20">20%</option>
+                <option value="0.35">35%</option>
+            </select>
+        </div>
+
+        <div class="fila">
+            <label>Pago Inicial:</label>
+            <span id="pIniOut"></span>
+        </div>
+
+        <div class="fila">
+            <label>Total a Financiar:</label>
+            <span id="totFinOut"></span>
+        </div>
+
+        <div class="fila">
+            <label>Pago Mensual:</label>
+            <span id="pMenOut"></span>
+        </div>
+
+        <div class="botones">
+            <button id="btnCalc">Calcular</button>
+            <button id="btnLimp">Limpiar</button>
+        </div>
+    </div>
+
+    <script src="/js/cotizacion.js"></script>
+</body>
+</html>
