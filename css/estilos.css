@@ -1,11 +1,9 @@
-/* Reset de estilos básicos */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Estilos generales del cuerpo */
 body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
@@ -13,7 +11,6 @@ body {
     color: #333;
 }
 
-/* Encabezado */
 header {
     text-align: center;
     background-color: #333333;
@@ -42,7 +39,7 @@ header h3 {
     font-style: italic;
 }
 
-/* Estilos del menú de navegación */
+
 nav {
     background-color: #444;
     padding: 10px;
@@ -69,7 +66,7 @@ nav ul li a:hover {
     text-decoration: underline;
 }
 
-/* Estilo de la sección de la imagen */
+
 section {
     text-align: center;
     margin: 20px 0;
@@ -80,14 +77,14 @@ section img {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-/* Línea horizontal */
+
 hr {
     margin: 30px 0;
     border: 0;
     border-top: 1px solid #ccc;
 }
 
-/* Estilo del pie de página */
+
 footer {
     text-align: center;
     background-color: #333;
